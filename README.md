@@ -1,7 +1,7 @@
 # A little bit about me
 
 - 18 years old
-- Moscow, NUST MISIS '30/'32 👨‍💻
+- Moscow, NUST MISIS '30 👨‍💻
 - Enjoy watching motorsports (F1, WEC), playing different types of games
 
 ## PC configuration
